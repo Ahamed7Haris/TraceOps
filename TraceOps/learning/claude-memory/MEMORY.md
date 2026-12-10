@@ -1,0 +1,1 @@
+- [HCL project context](traceops-project-context.md) — 3-person 6-hr IT-ticket RAG build; friend's reference repo + dataset facts
